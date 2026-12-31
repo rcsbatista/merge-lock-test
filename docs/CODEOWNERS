@@ -19,7 +19,6 @@ login/ @rcsbatista
 # who gets in
 security/ @rcsbatista
 # money
-payments/ @rcsbatista
 # money
 billing/ @rcsbatista
 # data that cannot be put back
@@ -33,7 +32,6 @@ migrations/ @rcsbatista
 # secrets
 *.key @rcsbatista
 # secrets
-secrets/ @rcsbatista
 # what goes live
 Dockerfile* @rcsbatista
 # what goes live
