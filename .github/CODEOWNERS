@@ -1,0 +1,58 @@
+# repo-lock sha256 53e7078ee2a39aa919c3f8347066a324bbfb447bc7fff2ebb29b05dae105591c
+# Risky paths: a PR that touches one waits for the owner. From factory/repo-lock.json in home.
+# the lock and the check themselves
+/.github/ @rcsbatista
+# the lock and the check themselves
+/scripts/check.sh @rcsbatista
+# what agents are told and allowed
+CLAUDE.md @rcsbatista
+# what agents are told and allowed
+AGENTS.md @rcsbatista
+# what agents are told and allowed
+.claude/ @rcsbatista
+# what agents are told and allowed
+.mcp.json @rcsbatista
+# who gets in
+auth/ @rcsbatista
+# who gets in
+login/ @rcsbatista
+# who gets in
+security/ @rcsbatista
+# money
+payments/ @rcsbatista
+# money
+billing/ @rcsbatista
+# data that cannot be put back
+migrations/ @rcsbatista
+# data that cannot be put back
+*.sql @rcsbatista
+# secrets
+.env* @rcsbatista
+# secrets
+*.pem @rcsbatista
+# secrets
+*.key @rcsbatista
+# secrets
+secrets/ @rcsbatista
+# what goes live
+Dockerfile* @rcsbatista
+# what goes live
+docker-compose* @rcsbatista
+# what goes live
+deploy/ @rcsbatista
+# what goes live
+infra/ @rcsbatista
+# what goes live
+*.tf @rcsbatista
+# outside code, and what the check runs
+package.json @rcsbatista
+# outside code, and what the check runs
+package-lock.json @rcsbatista
+# outside code, and what the check runs
+requirements*.txt @rcsbatista
+# outside code, and what the check runs
+pyproject.toml @rcsbatista
+# outside code, and what the check runs
+.npmrc @rcsbatista
+# outside code, and what the check runs
+.gitmodules @rcsbatista
